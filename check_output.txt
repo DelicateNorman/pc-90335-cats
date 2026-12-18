@@ -1,0 +1,26 @@
+Python: coherent.py
+12 amplitudes, two parities, 7 settings: 168 full coherent-state checks
+Branch probabilities, fidelities, POVM closure and two-bin yields passed
+Vacuum-contaminated even return rejected at amplitude 1
+Python: table.py
+alpha   FLTP        Titov       Full        Three       Optimized
+0.2 0.00039957 0.00011444 0.00045649 0.00022232 0.00026677
+0.5 0.01499628 0.00468769 0.01693019 0.00881401 0.01054213
+1 0.14500641 0.08874893 0.15182626 0.12790825 0.14247892
+1.1 0.17500814 0.12449500 0.18079952 0.16782826 0.18129399
+1.2 0.19967390 0.16225280 0.20410346 0.20560710 0.21481754
+1.5 0.23913377 0.25715319 0.24032937 0.28451121 0.28551255
+2 0.24966476 0.32087581 0.24970587 0.32622919 0.32623470
+3 0.24999998 0.33325104 0.24999998 0.33328761 0.33328761
+Every printed rate is rounded DOWN; add 1e-8 for an upper enclosure of that formula.
+Python: audit.py
+Symbolic two-bin inversion, old setting and leading deficit passed; false return rejected
+direct 0.2 0.00026677266
+direct 0.5 0.01054213557
+direct 1 0.14247892350
+direct 1.1 0.18129399407
+direct 1.2 0.21481754367
+direct 1.5 0.28551255461
+direct 2 0.32623470545
+direct 3 0.33328761127
+Independent optimizer inside all eight enclosures (diagnostic only)
